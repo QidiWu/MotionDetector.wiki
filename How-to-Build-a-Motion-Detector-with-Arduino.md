@@ -11,7 +11,8 @@ Hardware:
 Software:
 1.	Arduino IDE
 2.	Source code (included)
-![Motion Detector](http://a2.qpic.cn/psb?/V119D2Mq3oJSr3/ObWk*Spvq.hd0P7BY7kjviCExZoeyIdhdRusnn8EOaQ!/b/dD0BAAAAAAAA&ek=1&kp=1&pt=0&bo=IAMgAwAAAAARFyA!&vuin=245980226&tm=1503115200&sce=60-4-3&rf=viewer_4)
+
+![Required Materials](http://a3.qpic.cn/psb?/V119D2Mq3oJSr3/4Pf*W3wkdSetM1JLPEfWs6yl0Z2HHj1xU4dO9p4bZ5M!/b/dD0BAAAAAAAA&bo=WgFuAQAAAAARAAM!&rf=viewer_4)
 
 **Hardware Connections**
 
